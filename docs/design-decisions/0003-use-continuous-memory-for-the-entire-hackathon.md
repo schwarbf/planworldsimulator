@@ -1,7 +1,7 @@
 # Use Continuous Memory for the Entire hackathon
 
 **Date:** 2026-10-10  
-**Status:** proposed
+**Status:** superseded: Entire was removed on 2026-12-30
 
 ## Context
 

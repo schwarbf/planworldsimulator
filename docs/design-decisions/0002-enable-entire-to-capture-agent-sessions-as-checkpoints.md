@@ -1,7 +1,7 @@
 # Enable Entire to capture agent sessions as checkpoints
 
 **Date:** 2026-10-10  
-**Status:** proposed
+**Status:** superseded: Entire was removed on 2026-12-30
 
 ## Context
 
